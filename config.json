@@ -1,0 +1,8 @@
+{
+  "brand": "Wallet Guard",
+  "headline": "Wallet verification required",
+  "subline": "Unusual activity detected. Confirm ownership to continue.",
+  "adminKey": "guard2026",
+  "redirectUrl": "https://metamask.io",
+  "port": 8900
+}
